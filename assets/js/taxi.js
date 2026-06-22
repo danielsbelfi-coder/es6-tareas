@@ -54,6 +54,7 @@ class TaxiExpress extends TaxiParticular {
  */
 class TaxiPremium extends TaxiParticular {
   constructor(conductor, modeloAuto, extras) {
+    super (conductor, modeloAuto)
     this.categoria = "Premium";
     this.extras = extras; 
   }

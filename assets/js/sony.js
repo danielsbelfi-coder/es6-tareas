@@ -15,7 +15,7 @@ class ProductoSony {
    * Esto lanzará un ReferenceError: precio is not defined cuando se ejecute el método.
    */
   mostrarInformacion() {
-    console.log(`[${this.categoria}] ${this.nombre} | Modelo: ${this.modelo} | Precio: $${precio}`);
+    console.log(`[${this.categoria}] ${this.nombre} | Modelo: ${this.modelo} | Precio: $${this.precio}`);
   }
 }
 
